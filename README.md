@@ -27,22 +27,3 @@
   <br>
 
 </div>
-
-## Token Usage Stats
-
-<div align="center">
-
-  <br>
-
-  <!-- Tokens.ci -->
-  [
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://tokens.ci/api/embed/jexShain/svg?today=1&template=graph&rank=percent&tokens=compact&cost=compact">
-      <source media="(prefers-color-scheme: light)" srcset="https://tokens.ci/api/embed/jexShain/svg?theme=light&today=1&template=graph&rank=percent&tokens=compact&cost=compact">
-      <img alt="Token Usage Stats" src="https://tokens.ci/api/embed/jexShain/svg?theme=light&today=1&template=graph&rank=percent&tokens=compact&cost=compact" width="810">
-    </picture>
-  ](https://tokens.ci/u/jexShain)
-
-  <br>
-
-</div>
